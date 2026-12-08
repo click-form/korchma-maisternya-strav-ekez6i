@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — Корчма Майстерня Страв</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Корчма Майстерня Страв</a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_index">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_services">Меню і послуги</a>
+        <a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="lang-switch">
+        <button data-lang="uk" class="lang-btn active">UA</button>
+        <button data-lang="ru" class="lang-btn">RU</button>
+        <button data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <header class="page-header">
+      <h1 data-i18n="gallery_h1">Фотогалерея</h1>
+      <p class="page-subtitle" data-i18n="gallery_subtitle">Візуальні матеріали закладу: інтер'єр, літній майданчик та страви</p>
+    </header>
+
+    <div class="gallery-grid">
+      <figure class="gallery-card">
+        <img src="images/photo-03.jpg" alt="Подача фірмових страв» loading="lazy">
+        <figcaption data-i18n="g_cap_1">Подача страв у закладі</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="images/photo-04.jpg" alt="Подвір'я та літній майданчик" loading="lazy">
+        <figcaption data-i18n="g_cap_2">Літній майданчик на подвір'ї</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="images/photo-05.jpg" alt="Інтер'єрні деталі корчми" loading="lazy">
+        <figcaption data-i18n="g_cap_3">Інтер'єр ресторану</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Корчма Майстерня Страв &copy; 2026. <span data-i18n="footer_rights">Усі права захищені.</span></p>
+      <p class="footer-address">вулиця Козацька, 12, Умань, Черкаська область, Україна, 20300</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
