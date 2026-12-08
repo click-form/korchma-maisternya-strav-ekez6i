@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корчма Майстерня Страв — Ресторан української кухні</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Корчма Майстерня Страв</a>
+      <nav class="main-nav">
+        <a href="index.html" class="active" data-i18n="nav_index">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_services">Меню і послуги</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="lang-switch">
+        <button data-lang="uk" class="lang-btn active">UA</button>
+        <button data-lang="ru" class="lang-btn">RU</button>
+        <button data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow" data-i18n="hero_eyebrow">Ресторан української та домашньої кухні</span>
+          <h1 class="hero-title">Корчма Майстерня Страв</h1>
+          <p class="hero-desc" data-i18n="hero_desc">Традиційні страви, приготовані за класичними рецептами, власний літній майданчик на подвір'ї та різноманітне меню для гостей.</p>
+          <div class="hero-cta">
+            <a href="services.html" class="btn btn-primary" data-i18n="btn_menu">Переглянути меню</a>
+            <a href="contacts.html" class="btn btn-secondary" data-i18n="btn_contacts">Контакти та маршрут</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="images/photo-01.jpg" alt="Інтер'єр та подача страв у Корчма Майстерня Страв" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="facts-strip">
+      <div class="container">
+        <div class="facts-grid">
+          <div class="fact-item">
+            <span class="fact-label" data-i18n="fact_rating">Рейтинг Google Maps</span>
+            <strong class="fact-value">4.6 / 5</strong>
+            <span class="fact-sub" data-i18n="fact_reviews">1205 відгуків від гостей</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label" data-i18n="fact_price">Ціновий діапазон</span>
+            <strong class="fact-value">200–400 ₴</strong>
+            <span class="fact-sub" data-i18n="fact_price_sub">Середній чек закладу</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label" data-i18n="fact_hours_label">Графік роботи</span>
+            <strong class="fact-value">12:00 – 21:30</strong>
+            <span class="fact-sub" data-i18n="fact_hours_sub">Щодня без вихідних</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label" data-i18n="fact_service_label">Формати обслуговування</span>
+            <strong class="fact-value" data-i18n="fact_service_val">Заклад, доставка, із собою</strong>
+            <span class="fact-sub" data-i18n="fact_service_sub">Літній майданчик на подвір'ї</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="reviews_title">Відгуки відвідувачів</h2>
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text" data-i18n="rev_1">«Швидко та ввічливо обслужили. Шашлик всім сподобався. Кава — смачна. Рекомендую.»</p>
+            <footer class="review-footer" data-i18n="rev_source_1">Відгук з Google Maps</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text" data-i18n="rev_2">«Дуже задоволені! Смакота! Солянка вогонь! Рекомендую»</p>
+            <footer class="review-footer" data-i18n="rev_source_2">Відгук з Google Maps</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text" data-i18n="rev_3">«Уху із двох видів риби, з мідіями; борщ із салом і м'ясом. Все неймовірно смачне свіже і приготовлене з любов'ю, порції дуже добротні.»</p>
+            <footer class="review-footer" data-i18n="rev_source_3">Відгук з Google Maps</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="tags_title">Популярні теми у відгуках</h2>
+        <div class="tags-cloud">
+          <span class="tag-pill">борщ</span>
+          <span class="tag-pill">шашлик</span>
+          <span class="tag-pill">картопля по-селянськи</span>
+          <span class="tag-pill">вареники</span>
+          <span class="tag-pill">великі порції</span>
+          <span class="tag-pill">солянка</span>
+          <span class="tag-pill">ввічливий персонал</span>
+          <span class="tag-pill">домашня кухня</span>
+        </div>
+      </div>
+    </section>
+  <section class="editorial-facts"><p class="eyebrow">Коротке досьє закладу</p><h2>Що відомо з відкритого профілю</h2><p>Цей сайт зібрано навколо конкретної картки бізнесу. Нижче залишено лише відомості, які вдалося отримати з відкритих джерел. Такий формат допомагає швидко зорієнтуватися: зрозуміти тип закладу, перевірити опублікований графік і перейти до першоджерела, якщо потрібне найсвіжіше оновлення.</p><ul><li><strong>Категорія:</strong> Ресторан</li><li><strong>Оцінка Google Maps:</strong> 4.6 / 1205 відгуків</li><li><strong>Графік:</strong> вівторок: 12:00 to 21:30; середа: 12:00 to 21:30; четвер: 12:00 to 21:30; пʼятниця: 12:00 to 21:30; субота: 12:00 to 21:30; неділя: 12:00 to 21:30; понеділок: 12:00 to 21:30</li><li><strong>Формат обслуговування:</strong> Визначено компанією: Власниця – жінка, Варіанти послуги: Літній майданчик, Варіанти послуги: Безконтактна доставка, Варіанти послуги: Доставка, Варіанти послуги: Їжа із собою, Варіанти послуги: Їжа в закладі, Найкращі: Вишукані десерти, Найкращі: Жива музика, Найкращі: Смачна кава, Що тут популярне: Обіди, Що тут популярне: Вечері, Що тут популярне: Можна поїсти наодинці, Пропозиції: Алкогольні напої, Пропозиції: Вино, Пропозиції: Закуски, Пропозиції: Кава, Пропозиції: Коктейлі, Пропозиції: Міцні алкогольні напої, Пропозиції: Можна швидко перекусити, Пропозиції: Пиво, Пропозиції: Пізні вечері, Пропозиції: Салат-бар, Меню: Пізні сніданки, Меню: Обіди, Меню: Вечері, Меню: Десерт, Меню: Місця для сидіння, Меню: Послуги офіціантів, Зручності: Бар, Зручності: Туалет</li><li><strong>Ціновий рівень:</strong> 200–400 ₴</li></ul><h3>Враження гостей — без рекламних обіцянок</h3><ol><li>Були в Умані в Софіївці. Діти закомандували шашлик. Орієнтувалися на відгуки. В самому закладі були 2 броні, тому вільні були тільки столики на подвір&#39;ї, але погода дозволяла та ми й хотіли сісти на дворі. Швидко та ввічливо обслужили. Шашлик всім сподобався. Кава - смачна. Рекомендую. <small>Оцінка: 5</small></li><li>Вкусно и не дорого <small>Оцінка: 4</small></li><li>Дуже задоволені!  Смакота! Солянка вогонь! Рекомендую <small>Оцінка: 5</small></li><li>Очень вкусно готовят.&lt;br&gt;Отличный сервис <small>Оцінка: 5</small></li></ol><p>Відгуки відображають особистий досвід авторів і можуть стосуватися різних дат. Перед візитом корисно враховувати дату публікації, загальну оцінку та актуальність інформації в картці закладу.</p></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Корчма Майстерня Страв &copy; 2026. <span data-i18n="footer_rights">Усі права захищені.</span></p>
+      <p class="footer-address">вулиця Козацька, 12, Умань, Черкаська область, Україна, 20300</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
